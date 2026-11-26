@@ -7,7 +7,6 @@ Built for homework, quiz and math-practice sites (i-Ready, Mathopolis, or anythi
 
 ![Firefox](https://img.shields.io/badge/Firefox-142%2B-FF7139?logo=firefoxbrowser&logoColor=white)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
-![No build step](https://img.shields.io/badge/build-none%20required-brightgreen)
 
 ---
 

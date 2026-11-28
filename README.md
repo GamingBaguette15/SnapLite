@@ -77,7 +77,7 @@ SnapLite has no server of its own. The screenshot and extracted page text go **o
 | --- | --- |
 | Screenshot (PNG) | Gemini and/or the NVIDIA endpoint you enabled |
 | Question/answer text read from the DOM | same provider as the screenshot |
-| Gemini API key | Google `generativelanguage.googleapis.com` |
+| Gemini API key | `generativelanguage.googleapis.com` |
 | NVIDIA API key | `integrate.api.nvidia.com` |
 | Prompt + API key + site list | `browser.storage.local` on your machine only |
 

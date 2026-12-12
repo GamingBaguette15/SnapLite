@@ -1,7 +1,7 @@
 A Firefox extension that screenshots the page you're on, asks a vision model, and draws the answer **directly on the question** — short answers in a panel, plus callout bubbles with arrows anchored to the real answer fields.
 
 Built for homework, quiz and math-practice sites (i-Ready, Mathopolis, or anything you opt in), but it works on any page you enable.
-
+(Note: When the extension gets released on addon store I will still prioritize this github for versions)
 (Yes you can use the free tier apis specially with nvidia build)
 
 
